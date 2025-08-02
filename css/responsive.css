@@ -1,0 +1,148 @@
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+ 
+
+}
+
+/*
+====================================
+Small Screen - Tablate
+====================================
+*/
+@media screen and (min-width: 768px) and (max-width: 991px) {
+.nav-left ul li a {
+  padding: 0;
+}
+
+}
+
+/*
+====================================
+Small Screen - Mobile
+====================================
+*/
+@media screen and (min-width: 576px) and (max-width: 767px) {
+ 
+
+  .nav-left {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background: #333;
+    display: none;
+  }
+
+  .nav-left ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-left ul li {
+    border-top: 1px solid #444;
+  }
+  .nav-left ul li a {
+    display: block;
+    padding: 1rem;
+    color: #fff;
+  }
+
+  
+  /* Show nav when menu is toggled */
+
+  .menu-toggle:checked ~ .nav-left {
+    display: flex;
+  }
+
+    /* Show hamburger */
+    .hamburger {
+      display: block;
+    }
+
+
+   /* Center logo and keep right icons visible */
+  .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 30%;
+  }
+
+  .nav-right .profile {
+    display: none;
+  }
+
+  
+
+}
+
+/*
+====================================
+Xtra Small Screen - Small Mobile
+====================================
+*/
+@media screen and (max-width: 576px) {
+
+
+
+  .nav-left {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background: #333;
+    display: none;
+  }
+
+  .nav-left ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav-left ul li {
+    border-top: 1px solid #444;
+  }
+  .nav-left ul li a {
+    display: block;
+    padding: 1rem;
+    color: #fff;
+  }
+
+  
+  /* Show nav when menu is toggled */
+
+  .menu-toggle:checked ~ .nav-left {
+    display: flex;
+  }
+
+    /* Show hamburger */
+    .hamburger {
+      display: block;
+    }
+
+
+   /* Center logo and keep right icons visible */
+  .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 40%;
+    max-width: 100px;
+  }
+
+  .nav-right .profile {
+    display: none;
+  }
+
+
+
+
+
+  
+}

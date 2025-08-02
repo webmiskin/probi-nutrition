@@ -1,0 +1,284 @@
+
+/* font is here start */
+
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(../webfonts/HelveticaNeueBlack.otf);
+}
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(../webfonts/HelveticaNeueBold.otf);
+}
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(../webfonts/HelveticaNeueHeavy.otf);
+}
+
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(../webfonts/HelveticaNeueLight.otf);
+}
+
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(../webfonts/HelveticaNeueMedium.otf);
+}
+
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(../webfonts/HelveticaNeueRoman.otf);
+}
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(../webfonts/HelveticaNeueThin.otf);
+}
+
+@font-face {
+  font-family: "Helvetica Neue";
+  src: url(../webfonts/HelveticaNeueUltraLight.otf);
+}
+
+
+
+/* font is here end */
+
+
+
+
+body {
+  font-family: "Helvetica Neue";
+  font-size: 16px;
+  font-weight: 400;
+  background: #fff;
+  color: #333333;
+  overflow-x: hidden;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+a,
+button {
+    transition: 0.5s ease all;
+    -webkit-transition: 0.5s ease all;
+    -moz-transition: 0.5s ease all;
+    -ms-transition: 0.5s ease all;
+    -o-transition: 0.5s ease all;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a,
+a:hover {
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+p {
+  margin-bottom: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-bottom: 0;
+}
+
+label {
+  margin-bottom: 0;
+}
+
+::selection {
+  color: white;
+  background: #ff7675;
+}
+
+::-webkit-selection {
+  color: white;
+  background: #ff7675;
+}
+
+::-moz-selection {
+  color: white;
+  background: #ff7675;
+}
+
+.scrolltotop {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px 20px 0 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: block;
+  text-align: center;
+  padding-top: 8px;
+  font-size: 22px;
+  color: #ffffff;
+  position: fixed;
+  right: 5px;
+  bottom: 5px;
+  display: none;
+  transition: 0.2s all ease;
+  -webkit-transition: 0.2s all ease;
+  -moz-transition: 0.2s all ease;
+}
+
+.scrolltotop:hover {
+  background: #000;
+  color: #fff;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+  -webkit-box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+  -moz-box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.custom-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -8px;
+  margin-right: -8px;
+}
+
+
+.header-top {
+  background: #000;
+}
+
+.header-top p {
+color: rgba(255, 255, 254, 0.80);
+font-family: "Helvetica Neue";
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+text-align: center;
+padding: 15px 0;
+letter-spacing: 0.8px;
+}
+
+.header-top span {
+  color: #FFFFFE;
+  font-family: "Helvetica Neue";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  font-weight: 800;
+  margin-right: 10px;
+}
+
+
+
+/* navbar container  */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FFF;
+  padding: 23px 0;
+  position: relative;
+}
+
+
+/* navleft  */
+
+.nav-left ul {
+  display: flex;
+  align-items: center;
+  gap:30px;
+}
+
+.nav-left ul li a {
+  color: rgba(0, 0, 0, 0.90);
+  text-align: center;
+  font-family: "Helvetica Neue";
+  font-size: 14px;
+  font-weight: 600;
+  padding: 0.5rem;
+  transition: 0.3s ease all;
+}
+
+.nav-left ul li a:hover {
+  background: #444;
+  border-radius: 4px;
+  color: #fff;
+}
+
+/* logo  */
+
+.logo-area .logo {
+  width: 140px;
+}
+
+
+/* nav-right */
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-right a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #000;
+  border-radius: 60px;
+  border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+/* Hamburger menu (hidden by default) */
+
+.hamburger {
+  cursor: pointer;
+  border: 0.75px solid rgba(0, 0, 0, 0.10);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 40px;
+  display: none;
+
+
+}
+
+
+
+/* Hide checkbox */ 
+
+.menu-toggle {
+  display: none;
+}
+
